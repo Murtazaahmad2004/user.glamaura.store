@@ -149,21 +149,35 @@ $conn->close();
 
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta name="google-site-verification" content="Woi_sAHU7Yr3lbSN3FQQwS6AYAL2faoL-4jR_kwpVxw" />
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Glamaura - Home</title>
+<>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <meta name="google-site-verification" content="Woi_sAHU7Yr3lbSN3FQQwS6AYAL2faoL-4jR_kwpVxw">
 
-<link rel="stylesheet"
-      href="static/styling/user_styling/home.css">
+    <title>Glamaura – Beauty, Skincare & Makeup Products Online</title>
 
-<link rel="icon" type="image/webp" sizes="32x32" href="/static/icon.webp">
-<link rel="apple-touch-icon" sizes="180x180" href="/static/icon.webp">
+    <meta name="description" content="Discover beauty, skincare, makeup and personal care products at Glamaura. Explore quality products, exciting deals and shop online with ease.">
+
+    <meta name="robots" content="index, follow">
+
+    <meta name="author" content="Glamaura">
+
+    <meta property="og:title" content="Glamaura – Beauty, Skincare & Makeup Products Online">
+    <meta property="og:description" content="Discover beauty, skincare, makeup and personal care products at Glamaura. Explore quality products and shop online with ease.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://user-glamaura-store.vercel.app/">
+    <meta property="og:image" content="https://user-glamaura-store.vercel.app/static/icon.webp">
+
+    <link rel="canonical" href="https://user-glamaura-store.vercel.app/">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="static/styling/user_styling/home.css">
+
+    <link rel="icon" type="image/webp" sizes="32x32" href="/static/icon.webp">
+    <link rel="apple-touch-icon" sizes="180x180" href="/static/icon.webp">
 
 <style>
 /* Previous/next controls stay inside each product card image. */
