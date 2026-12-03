@@ -1,0 +1,37 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://user.glamaura.store/</loc>
+  </url>
+
+  <url>
+    <loc>https://user.glamaura.store/home.php</loc>
+  </url>
+
+  <url>
+    <loc>https://user.glamaura.store/shop.php</loc>
+  </url>
+
+  <url>
+    <loc>https://user.glamaura.store/contact.php</loc>
+  </url>
+
+  <url>
+    <loc>https://user.glamaura.store/shipping_policy.php</loc>
+  </url>
+
+  <url>
+    <loc>https://user.glamaura.store/refund_policy.php</loc>
+  </url>
+
+  <url>
+    <loc>https://user.glamaura.store/privacy_policy.php</loc>
+  </url>
+
+  <url>
+    <loc>https://user.glamaura.store/terms_of_service.php</loc>
+  </url>
+
+</urlset>
