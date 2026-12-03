@@ -150,6 +150,7 @@ $conn->close();
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta name="google-site-verification" content="Woi_sAHU7Yr3lbSN3FQQwS6AYAL2faoL-4jR_kwpVxw" />
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
